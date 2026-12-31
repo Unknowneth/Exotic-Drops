@@ -1,0 +1,35 @@
+{
+  "required": true,
+  "package": "com.notunanancyowen.exotic.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "AnvilScreenMixin",
+    "GuiMixin",
+    "HumanoidModelMixin",
+    "ItemInHandRendererMixin",
+    "LocalPlayerMixin",
+    "ModelBakeryMixin",
+    "PlayerRendererMixin"
+  ],
+  "mixins": [
+    "AbstractArrowMixin",
+    "AnvilMenuMixin",
+    "ArmorItemMixin",
+    "ArmorSlotMixin",
+    "BlowpipeItemMixin",
+    "CrossbowItemMixin",
+    "DartsMixin",
+    "EnchantmentHelperMixin",
+    "EquipableMixin",
+    "ExperienceOrbMixin",
+    "GrindstoneMenuMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "RangedBowAttackGoalMixin",
+    "SpearsCompatMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

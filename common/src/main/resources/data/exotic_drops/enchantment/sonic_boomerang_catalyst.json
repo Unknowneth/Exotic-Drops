@@ -1,0 +1,63 @@
+{
+  "description": {
+    "translate": "enchantment.exotic_drops.sonic_boomerang_catalyst"
+  },
+  "effects": {
+    "minecraft:damage": [
+      {
+        "effect": {
+          "type": "minecraft:multiply",
+          "factor": 1.25
+        },
+        "requirements": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "flags": {
+              "is_on_ground": false
+            }
+          }
+        }
+      }
+    ],
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:apply_mob_effect",
+          "max_amplifier": 3,
+          "max_duration": 1.5,
+          "min_amplifier": 3,
+          "min_duration": 1.5,
+          "to_apply": "minecraft:slowness"
+        },
+        "enchanted": "attacker",
+        "requirements": {
+          "condition": "minecraft:damage_source_properties",
+          "predicate": {
+            "direct_entity": {
+              "type": "exotic_drops:sonic_boomerang"
+            },
+            "is_direct": false
+          }
+        }
+      }
+    ]
+  },
+  "anvil_cost": 500,
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "hand"
+  ],
+  "supported_items": "exotic_drops:sonic_boomerang",
+  "exclusive_set": "#exotic_drops:exotic_catalyst"
+}
