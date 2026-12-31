@@ -1,0 +1,16 @@
+{
+  "values": [
+    "exotic_drops:black_cleaver",
+    "exotic_drops:blaze_bow",
+    "exotic_drops:redstone_re_repeater",
+    {
+      "id": "exotic_drops:phantom_spear",
+      "required": false
+    },
+    "exotic_drops:sonic_boomerang",
+    {
+      "id": "exotic_drops:wind_song",
+      "required": false
+    }
+  ]
+}
