@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "exotic_drops",
+  "version": "${version}",
+  "name": "Exotic Drops",
+  "description": "A mod that adds rare weapon drops to mobs",
+  "authors": [
+    "N0t_UN_Owen"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/exotic_drops/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.notunanancyowen.exotic.fabric.ExoticDropsFabric"
+    ],
+    "client": [
+      "com.notunanancyowen.exotic.fabric.client.ExoticDropsFabricClient"
+    ]
+  },
+  "mixins": [
+    "exotic_drops.mixins.json",
+    "exotic_drops.mixins.fabric.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.notunanancyowen.exotic.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": [
+    "DartsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "client": [
+    "BetterCombatMixin"
+  ]
+}
