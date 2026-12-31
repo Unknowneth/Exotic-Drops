@@ -1,0 +1,12 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "exotic_drops:item/black_cleaver_projectile_2"
+    },
+    "display": {
+        "fixed": {
+            "rotation": [ 0, 90, 0 ],
+            "scale": [ 1.2, 1.2, 0.1  ]
+        }
+    }
+}

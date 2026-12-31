@@ -1,0 +1,6 @@
+{
+    "parent": "exotic_drops:item/black_cleaver",
+    "textures": {
+        "layer0": "exotic_drops:item/black_cleaver_charge_4"
+    }
+}

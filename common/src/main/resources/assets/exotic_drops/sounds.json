@@ -1,0 +1,131 @@
+{
+  "item.blaze_bow.use": {
+    "subtitle": "subtitles.item.blaze_bow.use",
+    "sounds": [
+      {
+        "name": "minecraft:item/crossbow/quick_charge/quick1_1",
+        "volume": 0.65,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "item.blaze_bow.ready": {
+    "subtitle": "subtitles.item.blaze_bow.ready",
+    "sounds": [
+      "minecraft:block/candle/extinguish1",
+      "minecraft:block/candle/extinguish2",
+      "minecraft:block/candle/extinguish3"
+    ]
+  },
+  "item.redstone_re_repeater.ready": {
+    "subtitle": "subtitles.item.redstone_re_repeater.ready",
+    "sounds": [
+      "minecraft:random/click"
+    ]
+  },
+  "item.wind_song.use": {
+    "subtitle": "subtitles.item.wind_song.use",
+    "sounds": [
+      {
+        "name": "minecraft:entity/wind_charge/wind_burst1",
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:entity/wind_charge/wind_burst2",
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:entity/wind_charge/wind_burst3",
+        "volume": 0.8
+      }
+    ]
+  },
+  "item.sonic_boomerang.throw": {
+    "subtitle": "subtitles.item.sonic_boomerang.throw",
+    "sounds": [
+      "minecraft:entity/witch/throw1",
+      "minecraft:entity/witch/throw2",
+      "minecraft:entity/witch/throw3"
+    ]
+  },
+  "item.sonic_boomerang.hit": {
+    "subtitle": "subtitles.item.sonic_boomerang.hit",
+    "sounds": [
+      {
+        "name": "minecraft:mob/warden/sonic_boom1",
+        "volume": 0.65
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_boom2",
+        "volume": 0.65
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_boom3",
+        "volume": 0.65
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_boom4",
+        "volume": 0.65
+      }
+    ]
+  },
+  "item.phantom_spear.use": {
+    "subtitle": "subtitles.item.phantom_spear.use",
+    "sounds": [
+      {
+        "name": "minecraft:mob/phantom/death1",
+        "volume": 0.25
+      },
+      {
+        "name": "minecraft:mob/phantom/death2",
+        "volume": 0.25
+      },
+      {
+        "name": "minecraft:mob/phantom/death3",
+        "volume": 0.25
+      }
+    ]
+  },
+  "item.phantom_spear.hit": {
+    "subtitle": "subtitles.item.phantom_spear.hit",
+    "sounds": [
+      {
+        "name": "minecraft:mob/phantom/bite1",
+        "volume": 0.65
+      },
+      {
+        "name": "minecraft:mob/phantom/bite2",
+        "volume": 0.65
+      }
+    ]
+  },
+  "item.rocket_boots.fly": {
+    "subtitle": "subtitles.item.rocket_boots.fly",
+    "sounds": [
+      {
+        "name": "minecraft:block/candle/extinguish1",
+        "volume": 0.6,
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:block/candle/extinguish2",
+        "volume": 0.6,
+        "pitch": 1.2
+      },
+      {
+        "name": "minecraft:block/candle/extinguish3",
+        "volume": 0.6,
+        "pitch": 1.2
+      }
+    ]
+  },
+  "item.black_spindle.shoot": {
+    "subtitle": "subtitles.item.black_spindle.shoot",
+    "sounds": [
+      {
+        "name": "minecraft:mob/wither/shoot",
+        "volume": 0.75
+      }
+    ]
+  }
+}

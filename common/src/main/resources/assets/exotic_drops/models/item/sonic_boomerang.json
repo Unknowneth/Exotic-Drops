@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "exotic_drops:item/sonic_boomerang"
+  }
+}

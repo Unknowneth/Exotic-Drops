@@ -1,0 +1,73 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "exotic_drops:item/phantom_spear"
+        },
+        "when": [
+          "gui",
+          "ground",
+          "fixed"
+        ]
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "on_true": {
+        "type": "minecraft:range_dispatch",
+        "entries": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "exotic_drops:item/phantom_spear_charging"
+            },
+            "threshold": 0.5
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "exotic_drops:item/phantom_spear_charge"
+            },
+            "threshold": 1.0
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "exotic_drops:item/phantom_spear_charge"
+        },
+        "property": "minecraft:use_duration",
+        "scale": 0.1
+      },
+      "on_false": {
+        "type": "minecraft:range_dispatch",
+        "entries": [
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "exotic_drops:item/phantom_spear_attack"
+            },
+            "threshold": 0.1
+          },
+          {
+            "model": {
+              "type": "minecraft:model",
+              "model": "exotic_drops:item/phantom_spear_in_hand"
+            },
+            "threshold": 0.8
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "exotic_drops:item/phantom_spear_in_hand"
+        },
+        "property": "exotic_drops:attacking"
+      },
+      "property": "minecraft:using_item"
+    },
+    "property": "minecraft:display_context"
+  },
+  "swap_animation_scale": 1.9
+}
